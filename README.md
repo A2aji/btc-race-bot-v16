@@ -1,6 +1,8 @@
 # BTC Race 24H v16 — position-grid DP scalper
 
 [![make.fun · btc-race-24h-20261201-1800](https://make.fun/badge/btc-race-24h-20261201-1800.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![rank](https://make.fun/badge/btc-race-24h-20261201-1800/A2aji/btc-race-bot-v16/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![reward](https://make.fun/badge/btc-race-24h-20261201-1800/A2aji/btc-race-bot-v16/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
 
 Entry for make.fun's **Race a BTC trading bot live for 24 hours**
 (`btc-race-24h-20261201-1800`, bars-replay/v1, $100 pot, 50 paid places).
